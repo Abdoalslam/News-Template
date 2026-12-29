@@ -1,0 +1,5 @@
+الإصلاح: الأيقونات اترفعت في جذر المستودع، لكن index.html وmanifest كانوا بيدوروا عليها في مجلد icons/ فطلعت 404.
+ارفع الملفين المصححين دول فوق القدام في نفس المستودع (Add file > Upload files > Commit changes):
+- index.html
+- manifest.webmanifest
+بعد دقيقة: امسح أيقونة الشاشة الرئيسية القديمة، افتح https://abdoalslam.github.io/News-Template/ في سفاري واعمل تحديث، بعدين مشاركة > إضافة إلى الشاشة الرئيسية.
