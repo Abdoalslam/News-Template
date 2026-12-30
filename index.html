@@ -200,13 +200,13 @@ button:disabled{opacity:.45;cursor:not-allowed}
 </style>
 
 <!-- PWA: Abdelsalam News Templates (iPhone / Safari) -->
-<link rel="manifest" href="manifest.webmanifest" />
+<link rel="manifest" href="../manifest.webmanifest" />
 <meta name="theme-color" content="#050505" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="قوالب الأخبار" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon-180.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
 </head>
@@ -2723,7 +2723,7 @@ if(document.fonts&&document.fonts.ready){
   // Register service worker (requires HTTPS or localhost; silently skipped otherwise)
   if("serviceWorker" in navigator && (location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){
     window.addEventListener("load",function(){
-      navigator.serviceWorker.register("service-worker.js").catch(function(){});
+      navigator.serviceWorker.register("../service-worker.js").catch(function(){});
     });
   }
   // iOS Safari install hint, only when not already installed/standalone
@@ -2742,5 +2742,5 @@ if(document.fonts&&document.fonts.ready){
   }
 })();
 </script>
-</body>
+<a href="../" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#050505;color:#d4af37;border:1px solid #d4af37;border-radius:999px;padding:8px 16px;font-family:sans-serif;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.35)">⌂ الأدوات</a></body>
 </html>

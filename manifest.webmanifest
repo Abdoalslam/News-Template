@@ -1,39 +1,15 @@
 {
-  "name": "أداة ملء قوالب الأخبار — عبدالسلام إبراهيم",
-  "short_name": "قوالب الأخبار",
-  "description": "قوالب أخبار عبدالسلام إبراهيم: منشورات وريلز وفيديو 1x1، تعبئة وتصدير من التلفون.",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "name": "قوالب عبدالسلام إبراهيم",
+  "short_name": "قوالب عبدالسلام",
+  "description": "أدوات قوالب عبدالسلام إبراهيم: الأخبار، العدل والمساواة، وزارة المالية.",
+  "lang": "ar", "dir": "rtl",
+  "start_url": "./index.html", "scope": "./",
+  "display": "standalone", "orientation": "portrait",
+  "background_color": "#050505", "theme_color": "#050505",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "apple-touch-icon-180.png",
-      "sizes": "180x180",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"}
   ]
 }
